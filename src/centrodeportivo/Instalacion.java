@@ -46,6 +46,7 @@ public class Instalacion {
     public double calcularPrecio(int horas) {
         double precio = precioHora * horas;
         return precio;
+        
     }
 
     public boolean cambiarDisponibilidad(boolean disponible) {
