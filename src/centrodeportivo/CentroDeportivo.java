@@ -11,6 +11,7 @@ public class CentroDeportivo {
     private int horaInicio;
     private int duracion;
     private double precio;
+    
 
     public String getCliente() {
         return cliente;

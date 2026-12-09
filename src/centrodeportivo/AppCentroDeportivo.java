@@ -18,6 +18,7 @@ public class AppCentroDeportivo {
         i1.mostrarInformacion();
         i1.cambiarDisponibilidad(false);
         
+        
 //        Instalacion i2 = new Instalacion();
 //        i2.setNombre("Tenis");
 //        i2.setTipoIns("Tenis");

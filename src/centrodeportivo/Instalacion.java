@@ -2,7 +2,7 @@ package centrodeportivo;
 
 public class Instalacion {
 
-    private String nombre;
+    private String nombre ; 
     private String tipoIns;
     private double precioHora;
     private boolean disponible;
