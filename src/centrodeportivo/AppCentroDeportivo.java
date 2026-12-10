@@ -19,19 +19,19 @@ public class AppCentroDeportivo {
         i1.cambiarDisponibilidad(false);
         
         
-//        Instalacion i2 = new Instalacion();
-//        i2.setNombre("Tenis");
-//        i2.setTipoIns("Tenis");
-//        i2.setPrecioHora(30);
-//        i2.setDisponible(true);
-//        System.out.println(i2);
-//        
-//        Instalacion i3 = new Instalacion();
-//        i3.setNombre("Pàdel");
-//        i3.setTipoIns("Pádel");
-//        i3.setPrecioHora(25);
-//        i3.setDisponible(true);
-//        System.out.println(i3);
+        Instalacion i2 = new Instalacion();
+        i2.setNombre("Tenis");
+        i2.setTipoIns("Tenis");
+        i2.setPrecioHora(30);
+        i2.setDisponible(true);
+        System.out.println(i2);
+        
+        Instalacion i3 = new Instalacion();
+        i3.setNombre("Pàdel");
+        i3.setTipoIns("Pádel");
+        i3.setPrecioHora(25);
+        i3.setDisponible(true);
+        System.out.println(i3);
         
     }
 }
